@@ -11,7 +11,7 @@ namespace ArraySorting
         public static void Main()
         {
             int n;
-            Console.WriteLine("Enter Array Limits");
+            Console.WriteLine("Enter the  Array Limits");
             n = Convert.ToInt32(Console.ReadLine());
             int[] A = new int[n];
             Console.WriteLine("Enter Array Elements");
